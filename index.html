@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Date Request</title>
+
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ffe0ec, #e0f7ff);
+  font-family: Arial;
+}
+
+.card {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  width: 320px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 5px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.yes {
+  background: #ff5c8a;
+  color: white;
+}
+
+.no {
+  background: #ddd;
+}
+
+.result {
+  margin-top: 20px;
+  font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <h2>Hey 💬</h2>
+  <p>Would you like to go on a date?</p>
+
+  <button class="yes" onclick="yes()">YES</button>
+  <button class="no" onclick="no()">NO</button>
+
+  <div class="result" id="result"></div>
+</div>
+
+<script>
+function yes() {
+  document.getElementById("result").innerText = "Nice 🙂";
+}
+
+function no() {
+  document.getElementById("result").innerText = "Try again 😏";
+}
+</script>
+
+</body>
+</html>
